@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Tienda de Celulares</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-pink-200 to-purple-300 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center p-4 bg-white shadow-md sticky top-0 z-50">
+    <h1 class="text-2xl font-bold">Mi Tienda de Celulares</h1>
+    <nav class="hidden md:flex gap-6">
+      <a href="#inicio" class="hover:underline">Inicio</a>
+      <a href="#productos" class="hover:underline">Productos</a>
+      <a href="#contacto" class="hover:underline">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Inicio -->
+  <section id="inicio" class="h-[70vh] flex flex-col justify-center items-center text-center p-8">
+    <h2 class="text-4xl font-bold mb-4">Bienvenido a Mi Tienda</h2>
+    <p class="text-lg mb-6">Accesorios originales para tu celular. Envíos rápidos.</p>
+    <a href="#productos" class="bg-purple-600 text-white px-6 py-3 rounded-full shadow-lg hover:bg-purple-700 transition">Ver Productos</a>
+  </section>
+
+  <!-- Productos -->
+  <section id="productos" class="p-8">
+    <h2 class="text-3xl font-semibold mb-6 text-center">Productos</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-6">
+      <!-- Producto 1 -->
+      <div class="bg-white rounded-2xl shadow-lg p-4 hover:scale-105 transition-transform">
+        <img src="https://i.postimg.cc/PNpcLpYB/funda.jpg" alt="Funda Antigolpes" class="w-full h-56 object-cover rounded-xl mb-4" />
+        <h3 class="text-xl font-bold">Funda Antigolpes</h3>
+        <p class="text-sm text-gray-600">Protege tu celular de golpes y caídas.</p>
+        <p class="text-lg text-purple-700 font-semibold">$180</p>
+        <a href="https://wa.me/525615864343?text=Hola,%20me%20interesa%20la%20Funda%20Antigolpes" target="_blank" class="inline-flex items-center gap-2 bg-green-500 text-white px-4 py-2 mt-2 rounded-full shadow-lg hover:bg-green-600">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-5 h-5" /> WhatsApp
+        </a>
+      </div>
+      <!-- Producto 2 -->
+      <div class="bg-white rounded-2xl shadow-lg p-4 hover:scale-105 transition-transform">
+        <img src="https://i.postimg.cc/Z9D6VFY1/cargador.jpg" alt="Cargador Inalámbrico" class="w-full h-56 object-cover rounded-xl mb-4" />
+        <h3 class="text-xl font-bold">Cargador Inalámbrico</h3>
+        <p class="text-sm text-gray-600">Carga rápida y segura sin cables.</p>
+        <p class="text-lg text-purple-700 font-semibold">$350</p>
+        <a href="https://wa.me/525615864343?text=Hola,%20me%20interesa%20el%20Cargador%20Inalámbrico" target="_blank" class="inline-flex items-center gap-2 bg-green-500 text-white px-4 py-2 mt-2 rounded-full shadow-lg hover:bg-green-600">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-5 h-5" /> WhatsApp
+        </a>
+      </div>
+      <!-- Producto 3 -->
+      <div class="bg-white rounded-2xl shadow-lg p-4 hover:scale-105 transition-transform">
+        <img src="https://i.postimg.cc/DmY4rMKN/audifonos.jpg" alt="Audífonos Premium" class="w-full h-56 object-cover rounded-xl mb-4" />
+        <h3 class="text-xl font-bold">Audífonos Premium</h3>
+        <p class="text-sm text-gray-600">Sonido envolvente y de alta calidad.</p>
+        <p class="text-lg text-purple-700 font-semibold">$650</p>
+        <a href="https://wa.me/525615864343?text=Hola,%20me%20interesan%20los%20Audífonos%20Premium" target="_blank" class="inline-flex items-center gap-2 bg-green-500 text-white px-4 py-2 mt-2 rounded-full shadow-lg hover:bg-green-600">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-5 h-5" /> WhatsApp
+        </a>
+      </div>
+      <!-- Producto 4 -->
+      <div class="bg-white rounded-2xl shadow-lg p-4 hover:scale-105 transition-transform">
+        <img src="https://i.postimg.cc/CdRK7Lrq/soporte.jpg" alt="Soporte Magnético" class="w-full h-56 object-cover rounded-xl mb-4" />
+        <h3 class="text-xl font-bold">Soporte Magnético</h3>
+        <p class="text-sm text-gray-600">Mantén tu celular siempre a la vista.</p>
+        <p class="text-lg text-purple-700 font-semibold">$220</p>
+        <a href="https://wa.me/525615864343?text=Hola,%20me%20interesa%20el%20Soporte%20Magnético" target="_blank" class="inline-flex items-center gap-2 bg-green-500 text-white px-4 py-2 mt-2 rounded-full shadow-lg hover:bg-green-600">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-5 h-5" /> WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto general -->
+  <section id="contacto" class="p-8 bg-purple-100 text-center">
+    <h2 class="text-2xl font-semibold mb-4">Contáctanos</h2>
+    <p class="mb-4">Escríbenos por WhatsApp para cualquier consulta:</p>
+    <a href="https://wa.me/525615864343?text=Hola,%20estoy%20interesado%20en%20sus%20productos" target="_blank" class="inline-flex items-center gap-2 bg-green-500 text-white px-6 py-3 rounded-full shadow-lg hover:bg-green-600">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-6 h-6" /> Enviar Mensaje
+    </a>
+  </section>
+
+</body>
+</html>
